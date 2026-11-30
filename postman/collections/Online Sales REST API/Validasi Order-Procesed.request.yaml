@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{base_url}}/admin/orders/4/status"
+method: PATCH
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: json
+  content: "\r
+
+    {\r
+
+    \  \"status\": \"processed\"\r
+
+    }\r\n"
+auth:
+  type: bearer
+  credentials:
+    token: 5|LMaNKnL8UKzyewsXc1z1BmBN7xrzNvdudU2CCkgt2b0ed3c7
+settings: {}
+order: 15000

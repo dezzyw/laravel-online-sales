@@ -1,0 +1,23 @@
+$kind: http-request
+url: "{{base_url}}/admin/orders/5/confirm"
+method: PATCH
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: json
+  content: "{ \r
+
+    \  \"email\": \"admin@example.com\", \r
+
+    \  \"password\": \"Admin12345!\", \r
+
+    \  \"device_name\": \"Postman Admin\" \r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: 5|LMaNKnL8UKzyewsXc1z1BmBN7xrzNvdudU2CCkgt2b0ed3c7
+settings: {}
+order: 14000
